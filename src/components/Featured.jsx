@@ -6,7 +6,6 @@ const Featured = async () => {
     const res = await fetch("https://pixgen-sandy-beta.vercel.app/data.json")
     const photos = await res.json()
     const topGenerations = photos.slice(0, 8);
-    console.log(topGenerations)
 
     return (
         <div className='w-11/12 mx-auto my-5'>
